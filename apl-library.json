@@ -1,18 +1,19 @@
 {
-  "name": "timm",
-  "version": "1.0.0",
-  "title": "مكتبة timm للغة APL",
-  "description": "نماذج الرؤية الحاسوبية. كلمات عربية للغة APL تلف حزمة timm.",
-  "entry": "timm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "timm"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "timm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-timm"
+ "name": "timm",
+ "version": "1.0.0",
+ "title": "مكتبة timm للغة APL",
+ "description": "نماذج الرؤية الحاسوبية. كلمات عربية للغة APL تلف حزمة timm.",
+ "entry": "timm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "timm"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "timm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-timm",
+ "package": "timm"
 }
